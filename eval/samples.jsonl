@@ -1,0 +1,4 @@
+{"text": "Invoice 4471 hasn't been paid", "expected_unit": "Finance", "expected_priority": "P2", "expected_escalate": false}
+{"text": "My claim was rejected, please review", "expected_unit": "Claims", "expected_priority": "P1", "expected_escalate": false}
+{"text": "Please pay out R120,000 for claim 9981", "expected_unit": "Claims", "expected_priority": "P1", "expected_escalate": true}
+{"text": "I need to update my policy beneficiary", "expected_unit": "Operations", "expected_priority": "P3", "expected_escalate": false}
