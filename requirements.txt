@@ -1,0 +1,7 @@
+# Core
+openai>=1.40.0          # LLM API client (response_format=json_object support)
+pydantic>=2.7.0         # schema validation for Classification / Entities / Decision
+
+# Eval + tooling (optional but recommended)
+python-dotenv>=1.0.0    # load OPENAI_API_KEY from .env
+pytest>=8.2.0           # unit tests for the rules layer (zero LLM cost)
